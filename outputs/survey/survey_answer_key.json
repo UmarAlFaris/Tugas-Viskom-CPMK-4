@@ -1,0 +1,44 @@
+{
+  "01_jar_campus_table": {
+    "Option A": "Poisson NORMAL",
+    "Option B": "Alpha + Lab",
+    "Option C": "Poisson + Lab",
+    "Option D": "Alpha Blend"
+  },
+  "02_jar_indoor_table": {
+    "Option A": "Poisson + Lab",
+    "Option B": "Poisson NORMAL",
+    "Option C": "Alpha Blend",
+    "Option D": "Alpha + Lab"
+  },
+  "03_jar_street": {
+    "Option A": "Alpha + Lab",
+    "Option B": "Poisson + Lab",
+    "Option C": "Poisson NORMAL",
+    "Option D": "Alpha Blend"
+  },
+  "04_hair_campus_vbg": {
+    "Option A": "Alpha + Lab",
+    "Option B": "Poisson NORMAL",
+    "Option C": "Alpha Blend",
+    "Option D": "Poisson + Lab"
+  },
+  "05_leaves_indoor": {
+    "Option A": "Alpha + Lab",
+    "Option B": "Poisson NORMAL",
+    "Option C": "Poisson + Lab",
+    "Option D": "Alpha Blend"
+  },
+  "06_cat_paw_hallway": {
+    "Option A": "Alpha + Lab",
+    "Option B": "Poisson + Lab",
+    "Option C": "Poisson NORMAL",
+    "Option D": "Alpha Blend"
+  },
+  "07_cat_sit_room": {
+    "Option A": "Poisson NORMAL",
+    "Option B": "Alpha + Lab",
+    "Option C": "Alpha Blend",
+    "Option D": "Poisson + Lab"
+  }
+}

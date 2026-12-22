@@ -4,6 +4,5 @@ __pycache__/
 *.pt
 Tools
 data/processed/
-outputs/
 *.pyc
 .ipynb_checkpoints/
