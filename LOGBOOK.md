@@ -4,3 +4,7 @@ Logbook
 - Membuat Repo
 - Mengambil Foto
 - Membuat Hipotesis
+- Downscale Photo
+- Manually Painted Trimap
+- Manually Alpha
+- 

@@ -2,3 +2,8 @@
 __pycache__/
 *.pth
 *.pt
+Tools
+data/processed/
+outputs/
+*.pyc
+.ipynb_checkpoints/
