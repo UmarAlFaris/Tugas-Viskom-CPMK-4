@@ -1,11 +1,3 @@
-"""
-Stage 2 — Placement, Lab Harmonization, Alpha Blending, and Poisson Blending (Sub-CPMK 4.2)
-NRP 5054241015 -> Track M:
-    - Alpha Blending (feathering)
-    - Poisson Blending (D2 = 1 -> cv2.NORMAL_CLONE)
-    - Lab Harmonization (Reinhard mean & std matching per L, a, b channel)
-"""
-
 from __future__ import annotations
 
 import cv2

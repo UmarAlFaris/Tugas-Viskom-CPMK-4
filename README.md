@@ -6,7 +6,7 @@
 
 ## Penugasan Berbasis NRP
 - D1 = 5 (ganjil): Track M -> Matting & Compositing
-- D2 = 1 (`1 mod 3 = 1`): Metode blending pembanding -> Poisson Blending
+- D2 = 1 (`1 mod 3 = 1`): Metode blending pembanding -> Poisson Blending cv2.NORMAL_CLONE
 - D3 = 0 (`0 mod 2 = 0`): Variasi matting -> Closed-Form Matting dengan trimap buatan sendiri
 
 ## Foto

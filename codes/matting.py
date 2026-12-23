@@ -1,8 +1,3 @@
-"""
-Stage 1 — Image Loading, Trimap Preparation, and Closed-Form Matting (Sub-CPMK 4.1)
-NRP 5054241015 -> D3 = 0 (even) -> Closed-Form Matting (pymatting) with manual trimap.
-"""
-
 from __future__ import annotations
 
 from pathlib import Path

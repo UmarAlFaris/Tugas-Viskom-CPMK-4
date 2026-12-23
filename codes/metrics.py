@@ -1,10 +1,3 @@
-"""
-Stage 3 — Quantitative Metrics and Qualitative Visualization Helpers (Sub-CPMK 4.4)
-- Matting     : SAD, MSE strictly on the trimap Unknown region (128)
-- Compositing : PSNR, SSIM, LPIPS (AlexNet) vs. real photographed GT
-- Harmonize   : CIE Lab |mu_F - mu_B| and |std_F - std_B| before & after harmonization
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
